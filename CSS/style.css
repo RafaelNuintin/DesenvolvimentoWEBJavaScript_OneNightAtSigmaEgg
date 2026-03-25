@@ -1,0 +1,257 @@
+@import url('https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap');
+
+body{
+    background-image: url("../Imagens/estatica.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    user-select: none;
+    background-color: black;
+}
+
+#iniciar{
+    max-width: fit-content;
+}
+
+#title{
+    font-size: 60px;
+    margin-left: 5%;
+}
+
+#icon{
+    position: absolute;
+    bottom: -375px;
+    margin-left: 35%;
+}
+
+#icon img{
+    width: 350%;
+}
+
+#iniciar{
+    margin-left: 5%;
+    margin-top: 150px;
+    font-size: 40px;
+}
+
+#custom{
+    font-size: 60px;
+    text-align: center;
+}
+
+#dif{
+    display: flex;
+}
+
+#dif img{
+    border: white thick solid;
+}
+
+#dif figure{
+    margin: auto;
+}
+
+#selector{
+    display: flex;
+}
+
+#selector h2{
+    margin: auto;
+}
+
+.start{
+    text-align: center;
+    margin-top: 60px;
+}
+
+#noite{
+    padding: 15px;
+    width: 30%;
+    border-radius: 0px;
+    border: solid thick white;
+    font-family: tektur;
+    font-weight: bolder;
+    background-color: black;
+    color: white;
+    font-size: 30px;
+}
+
+#noite, #dif img{
+    box-shadow: 0.5px 0.5px 10px white;
+}
+
+#noite:hover{
+    background-color: white;
+    color: black;
+}
+
+.camera{
+    background-color: gray;
+    opacity: 0.4;
+    max-width: 75px;
+    text-align: center;
+    border: medium white solid;
+    padding: 30px;
+    margin-top: 12%;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+#mesa{
+    position: fixed;
+    bottom: -7%;
+    left: 20%;
+}
+
+#tela{
+    position: fixed;
+    bottom: 5%;
+    left: 50%;
+    z-index: 3;
+}
+
+#rebootInput{
+    position: fixed;
+    left: 60%;
+    bottom: 40%;
+    display: flex;
+    z-index: 4;
+}
+
+#reboot{
+    font-size: 35px;
+    border: none;
+    background: none;
+    color: green;
+    font-family: tektur;
+}
+
+#reboot:hover{
+    text-decoration: underline;
+}
+
+.delay{
+    width: 25px;
+    height: 60px;
+    background-color: green;
+
+    animation: delay 1s ease infinite;
+}
+
+@keyframes delay{
+    0% {
+        transform: translateX(0);
+    }
+    50% {
+        transform: translateX(50px);
+    }
+}
+
+.cams{
+    display: flex;
+    position: fixed;
+    top: 5%;
+    left: 10%;
+}
+
+.cam1, .cam2, .cam3, .cam4, .cam5{
+    background-color: whitesmoke;
+    color: rgb(29, 29, 29);
+    padding: 20px;
+    margin-right: 5px;
+    border: rgb(110, 110, 110) medium solid;
+}
+
+.cam1:hover, .cam2:hover, .cam3:hover, .cam4:hover, .cam5:hover{
+    background-color: rgb(145, 145, 145);
+}
+
+.camSelect{
+    background-color: green;
+    color: aliceblue;
+    border-color: cornflowerblue;
+}
+
+.luz{
+    height: 400px;
+    width: 400px;
+    position: fixed;
+    left: 35%;
+    bottom: 25%;
+    z-index: 2;
+}
+
+.camFechada{
+    display: none;
+}
+
+.luzApagada{
+    display: none;
+}
+
+#time{
+    position: fixed;
+    right: 5%;
+    top: 5%;
+    font-size: 30px;
+}
+
+#sigmaEgg{
+    position: absolute;
+}
+
+.sigmaEggCam2{ /* 200 */
+    left: 50%;
+    bottom: 25%;
+}
+
+.sigmaEggCam1{ /* 200 */
+    left: 55%;
+    bottom: 10%;
+}
+
+.sigmaEggCam3{ /* 225 */
+    left: 25%;
+    bottom: 10%;
+}
+
+.sigmaEggCam4{ /* 250 */
+    left: 60%;
+    bottom: 10%;
+}
+
+.sigmaEggCam5{ /* 350 */
+    left: 35%;
+    bottom: 10%;
+}
+
+.sigmaEggOffice{ /* 250 */
+    left: 37.5%;
+    bottom: 25%;
+}
+
+.fritar{
+    position: fixed;
+    left: 60%;
+    bottom: 25%;
+    z-index: 5;
+}
+
+#btnFritar{
+    border: aliceblue thick solid;
+    max-width: fit-content;
+    border-radius: 15px;
+}
+
+#btnFritar:hover{
+    border-color: green;
+}
+
+.fritura{
+    position: fixed;
+    left: 35%;
+    bottom: 30%;
+    z-index: 2;
+}
